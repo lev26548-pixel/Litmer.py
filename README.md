@@ -23,7 +23,7 @@
 ## Быстрый старт
 
 ```bash
-git clone https://github.com/<твой-ник>/Litmer.py.git
+git clone https://github.com/lev26548-pixel/litmer.py.git
 cd Litmer.py
 pip install -r requirements.txt
 python3 litmer.py
@@ -61,7 +61,7 @@ python3 litmer.py "/models/a.gguf && /models/b.gguf"
 
 ```bash
 pkg install python git llama-cpp
-git clone https://github.com/<твой-ник>/Litmer.py.git
+git clone https://github.com/lev26548-pixel/Litmer.py.git
 cd Litmer.py
 python litmer.py
 ```
