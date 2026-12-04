@@ -1,0 +1,47 @@
+LITMER.PY PERSONAL USE LICENSE, version 1.0
+
+Copyright (c) 2026 MINIISPIC. All rights reserved.
+
+This is NOT an open source license. The source code is published so that it
+can be read and used as described below, nothing more.
+
+1. WHAT YOU MAY DO
+   You may download an unmodified copy of Litmer.py (the "Software") and run it
+   for your own personal, non-commercial use, on devices that you own or control.
+
+2. WHAT YOU MAY NOT DO
+   a) Modify, adapt, translate, patch, port, or create derivative works of the
+      Software, in whole or in part.
+   b) Copy, redistribute, republish, mirror, host, sublicense, sell, or
+      otherwise make the Software available to anyone else, except for the
+      copies that the GitHub Terms of Service allow to exist on GitHub itself
+      (viewing and forking of this public repository).
+   c) Use the Software commercially, in a business, or to provide a service to
+      other people (for example, hosting it for customers or colleagues).
+   d) Remove or alter the copyright notice, this license, the name, or the logo.
+   e) Present the Software, or any part of it, as your own work, or use its
+      name, logo, or interface design for your own products.
+
+3. OWNERSHIP
+   The Software is licensed, not sold. MINIISPIC keeps all rights that are not
+   expressly granted in this license.
+
+4. THIRD-PARTY COMPONENTS AND MODELS
+   Litmer.py runs on top of llama-cpp-python or llama.cpp and can load model
+   files. Those components and models are not part of the Software and are
+   covered by their own licenses, which you must follow yourself.
+
+5. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO MERCHANTABILITY, FITNESS FOR A
+   PARTICULAR PURPOSE AND NON-INFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE
+   LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE SOFTWARE
+   OR ITS USE.
+
+6. TERMINATION
+   If you break any term of this license, your rights under it end
+   automatically, and you must delete all copies of the Software.
+
+7. OTHER PERMISSIONS
+   To ask for permission to do something this license does not allow, write to
+   https://t.me/whur_support
