@@ -24,7 +24,7 @@
 
 ```bash
 git clone https://github.com/lev26548-pixel/litmer.py.git
-cd Litmer.py
+cd litmer.py
 pip install -r requirements.txt
 python3 litmer.py
 ```
